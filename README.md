@@ -1,4 +1,4 @@
-<p> This is a short professional bio or project description</p>
+<p> This is a short professional bio or project description.</p>
 
 <p align="center">
 <img alt="" src="docs/graphics/logos/banner_readme.png"/>
